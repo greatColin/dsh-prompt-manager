@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="pmv-accent" x1="330" y1="40" x2="600" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="592" height="252" rx="14" fill="#8a93a5" fill-opacity="0.06" stroke="#8a93a5" stroke-opacity="0.45" stroke-width="1.6"/>
+
+  <rect x="44" y="44" width="132" height="13" rx="6.5" fill="#8a93a5" fill-opacity="0.45"/>
+  <rect x="452" y="42" width="64" height="20" rx="10" fill="none" stroke="#8a93a5" stroke-opacity="0.5" stroke-width="1.4"/>
+  <rect x="524" y="42" width="64" height="20" rx="10" fill="url(#pmv-accent)" fill-opacity="0.18" stroke="url(#pmv-accent)" stroke-width="1.4"/>
+  <path d="M44 76h552" stroke="#8a93a5" stroke-opacity="0.3" stroke-width="1.4"/>
+
+  <rect x="44" y="92" width="236" height="44" rx="8" fill="#8a93a5" fill-opacity="0.1" stroke="#8a93a5" stroke-opacity="0.3" stroke-width="1.4"/>
+  <rect x="58" y="104" width="96" height="10" rx="5" fill="#8a93a5" fill-opacity="0.55"/>
+  <rect x="58" y="120" width="130" height="7" rx="3.5" fill="#8a93a5" fill-opacity="0.3"/>
+  <rect x="240" y="101" width="28" height="13" rx="6.5" fill="url(#pmv-accent)" fill-opacity="0.35"/>
+
+  <rect x="44" y="146" width="236" height="44" rx="8" fill="url(#pmv-accent)" fill-opacity="0.12" stroke="url(#pmv-accent)" stroke-opacity="0.6" stroke-width="1.6"/>
+  <rect x="58" y="158" width="110" height="10" rx="5" fill="url(#pmv-accent)" fill-opacity="0.6"/>
+  <rect x="58" y="174" width="146" height="7" rx="3.5" fill="#8a93a5" fill-opacity="0.3"/>
+  <rect x="240" y="155" width="28" height="13" rx="6.5" fill="url(#pmv-accent)" fill-opacity="0.5"/>
+
+  <rect x="44" y="200" width="236" height="44" rx="8" fill="#8a93a5" fill-opacity="0.1" stroke="#8a93a5" stroke-opacity="0.3" stroke-width="1.4"/>
+  <rect x="58" y="212" width="86" height="10" rx="5" fill="#8a93a5" fill-opacity="0.55"/>
+  <rect x="58" y="228" width="118" height="7" rx="3.5" fill="#8a93a5" fill-opacity="0.3"/>
+  <rect x="240" y="209" width="28" height="13" rx="6.5" fill="#8a93a5" fill-opacity="0.35"/>
+
+  <path d="M310 88v168" stroke="#8a93a5" stroke-opacity="0.3" stroke-width="1.4"/>
+
+  <rect x="330" y="92" width="150" height="11" rx="5.5" fill="#8a93a5" fill-opacity="0.5"/>
+  <rect x="330" y="112" width="40" height="14" rx="7" fill="url(#pmv-accent)" fill-opacity="0.35"/>
+  <rect x="456" y="88" width="62" height="22" rx="11" fill="none" stroke="#8a93a5" stroke-opacity="0.45" stroke-width="1.4"/>
+  <rect x="526" y="88" width="70" height="22" rx="11" fill="url(#pmv-accent)" fill-opacity="0.18" stroke="url(#pmv-accent)" stroke-width="1.4"/>
+
+  <rect x="330" y="130" width="266" height="124" rx="8" fill="#8a93a5" fill-opacity="0.08" stroke="#8a93a5" stroke-opacity="0.3" stroke-width="1.4"/>
+  <rect x="346" y="146" width="120" height="8" rx="4" fill="#8a93a5" fill-opacity="0.28"/>
+  <rect x="346" y="164" width="200" height="8" rx="4" fill="#8a93a5" fill-opacity="0.28"/>
+  <rect x="346" y="182" width="170" height="8" rx="4" fill="#8a93a5" fill-opacity="0.28"/>
+  <rect x="346" y="200" width="210" height="8" rx="4" fill="#8a93a5" fill-opacity="0.28"/>
+  <rect x="346" y="218" width="96" height="8" rx="4" fill="#8a93a5" fill-opacity="0.28"/>
+  <rect x="346" y="236" width="154" height="8" rx="4" fill="#8a93a5" fill-opacity="0.28"/>
+</svg>

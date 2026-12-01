@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prompt manager",
+    "description": "Browse and edit the instruction files and skills that reach the model context, per workspace. Open Settings → Prompt manager, pick a workspace, and edit a file; a saved file applies to new sessions, and packaged resources stay read-only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
